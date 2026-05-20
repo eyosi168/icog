@@ -1,0 +1,11 @@
+intern_id,background,known_skills,orientation,target_project
+I001,ML Student,"Python,Regression",Research,P05
+I002,Backend Developer,"Python,APIs,Django",Engineering,P01
+I003,AI Enthusiast,"Python,NLP",Balanced,P11
+I004,Systems Student,"Rust,C++",Engineering,P16
+I005,Math Student,"Linear Algebra,Probability",Research,P09
+I006,Frontend Dev,"TypeScript,React",Engineering,P01
+I007,DL Learner,"PyTorch,CNN",Balanced,P12
+I008,Researcher,"Logic,Proof Systems",Research,P15
+I009,Data Engineer,"Python,SQL",Balanced,P02
+I010,RL Student,"Python,RL",Research,P13

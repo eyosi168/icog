@@ -1,0 +1,35 @@
+project_id,project_name,description,domain,subdomain,difficulty,research_intensity,engineering_intensity,required_skills
+
+P01,Mindplex,"Decentralized AI media platform combining blockchain, personal AI, and distributed systems.",Platform Engineering,Decentralized AI Platform,Intermediate,4,9,"Flutter,SvelteKit,API Development,Blockchain,Distributed Systems"
+
+P02,RejuveBio,"Biomedical knowledge graph system for accelerating biological research using graph reasoning and AI.",Knowledge Graph AI,Bioinformatics KG,Advanced,8,7,"Neo4j,Knowledge Graphs,RAG,NLP,Backend Development"
+
+P03,MOSES,"Symbolic evolutionary search framework porting genetic program optimization into Hyperon.",Symbolic AI,Evolutionary Search,Advanced,10,6,"MeTTa,Functional Programming,Search Algorithms,Symbolic Reasoning"
+
+P04,Pattern Miner,"Hypergraph mining engine for discovering frequent and surprising reasoning patterns.",Symbolic AI,Hypergraph Mining,Advanced,9,7,"MeTTa,C++,Probability,Pattern Mining"
+
+P05,NAC,"Predictive coding transformer architecture exploring biologically inspired deep learning alternatives.",Deep Learning Research,Predictive Coding Transformers,Advanced,10,8,"PyTorch,Transformers,Optimization,Deep Learning"
+
+P06,MeTTa KG,"High-performance graph infrastructure and visualization platform for Hyperon knowledge systems.",Knowledge Graph Systems,Graph Infrastructure,Intermediate,7,9,"Rust,Graph Databases,Frontend Systems"
+
+P07,Concept Blending,"Computational creativity system for autonomous concept synthesis using evolutionary methods.",Cognitive Architecture,Computational Creativity,Advanced,9,6,"MeTTa,Genetic Algorithms,Research Methods"
+
+P08,OpenPSI,"Emotion-driven intelligent agent system modeling motivation and adaptive decision-making.",Cognitive Systems,Emotion Modeling,Advanced,9,7,"MeTTa,Cognitive Science,Probabilistic Reasoning"
+
+P09,Quantum Team,"Quantum-inspired optimization research for fuzzy formal concept analysis using QUBO.",Quantum Optimization,QUBO Systems,Advanced,10,6,"Python,Qiskit,Optimization,Linear Algebra"
+
+P10,AI Video Generation,"Long-form anime video generation pipeline with consistency-aware diffusion workflows.",Generative AI,Long-form Video,Intermediate,7,8,"Python,ComfyUI,LoRA,RAG"
+
+P11,Qwestor,"Persistent AI research assistant using memory, symbolic reasoning, and autonomous discovery.",AI Agents,Research Assistant Systems,Advanced,8,8,"LangGraph,RAG,Knowledge Graphs,Agent Systems"
+
+P12,Continual Learning,"Causal continual learning framework for cumulative intelligence in neural systems.",Deep Learning Research,Causal Continual Learning,Advanced,10,7,"PyTorch,JAX,Continual Learning"
+
+P13,SubRep,"Reinforcement learning skill certification framework for safe compositional transfer.",Reinforcement Learning,Skill Certification,Advanced,9,8,"PyTorch,Reinforcement Learning,MeTTa"
+
+P14,AI Music,"Hybrid symbolic-neural music generation system using structural priors and probabilistic bridges.",Generative AI,Symbolic Music Generation,Advanced,10,6,"Music Theory,Generative Models,Optimization"
+
+P15,Automated Theorem Prover,"Neuro-symbolic formal proof generation integrating Lean, GNNs, and probabilistic reasoning.",Neuro-Symbolic AI,Formal Verification,Advanced,10,8,"Lean4,GNNs,PLN,Symbolic Reasoning"
+
+P16,Cordial Miners,"DAG-based blockchain consensus implementation focused on cordial parallel mining.",Blockchain Systems,DAG Consensus,Advanced,8,9,"Rust,Consensus Algorithms,DAGs"
+
+P17,HyperClaw,"Cognitive orchestration layer coordinating heterogeneous AGI modules in Hyperon.",AGI Orchestration,Cognitive Coordination,Advanced,10,8,"MeTTa,Agent Systems,Hypergraph Systems"
